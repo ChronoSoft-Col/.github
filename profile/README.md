@@ -31,6 +31,15 @@
 
 ---
 
+### Proyectos entregados y menciones destacadas
+
+Además de nuestros productos propios, hemos acompañado a empresas reales con soluciones diseñadas a su medida:
+
+- **App de Siniestros (SOTRAMES):** Aplicación móvil creada para agilizar el reporte, registro y seguimiento de siniestros directamente desde campo.
+- **Aplicaciones para El Cielo:** Soluciones digitales desarrolladas y entregadas a la medida para respaldar su operación y experiencia de negocio.
+
+---
+
 ### Nuestra filosofía
 
 - **Velocidad en horas pico:** cada pantalla está pensada para quien atiende al cliente y para quien necesita cuentas claras.
